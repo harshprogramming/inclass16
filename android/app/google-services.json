@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "143605709099",
+    "project_id": "authentifica-fa1f2",
+    "storage_bucket": "authentifica-fa1f2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:143605709099:android:9b257d09f8a1c301336d6e",
+        "android_client_info": {
+          "package_name": "com.example.inclass16"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAEkwZWix2rJ3cH5C-0B0VgEWnRcBYNOiY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:143605709099:android:c14e04a12e730442336d6e",
+        "android_client_info": {
+          "package_name": "com.example.inclass_16"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAEkwZWix2rJ3cH5C-0B0VgEWnRcBYNOiY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
